@@ -5,7 +5,7 @@ const primaryNav = document.querySelector("#primary-nav");
 const contactForm = document.querySelector("#contact-form");
 const formStatus = document.querySelector("#form-status");
 const currentYear = document.querySelector("#current-year");
-const contactEmail = "hello@kay-solutions.com";
+const contactEmail = "kevin@kay-solutions.com";
 
 function closeMenu() {
   menuToggle.setAttribute("aria-expanded", "false");
